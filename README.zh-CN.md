@@ -64,7 +64,7 @@ cd AI-Coding-Toolkit
 ```
 
 安装脚本会：
-1. 自动检测你的工具（Claude Code / Trae / Codex CLI / Gemini CLI）
+1. 自动检测你的工具（Claude Code / Trae / Codex CLI / Gemini CLI / Cursor）
 2. 复制所有 21 个技能到对应的 skills 目录
 3. 复制文档模板到 `docs/templates/`
 4. 输出下一步操作指引
