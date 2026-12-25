@@ -64,7 +64,7 @@ cd AI-Coding-Toolkit
 ```
 
 The install script will:
-1. Auto-detect your IDE (Claude Code / Trae / Codex CLI / Gemini CLI)
+1. Auto-detect your IDE (Claude Code / Trae / Codex CLI / Gemini CLI / Cursor)
 2. Copy all 21 skills to the correct skills directory
 3. Copy document templates to `docs/templates/`
 4. Print next-step guidance
